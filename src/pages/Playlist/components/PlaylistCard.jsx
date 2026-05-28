@@ -50,7 +50,7 @@ export default function PlaylistCard({
     try {
       setUpgradeLoading(true);
 
-      toast.loading("Processing upgrade...");
+      // toast.loading("Processing upgrade...");
 
       const res = await upgradePlaylistApi({
         quizId,
@@ -105,9 +105,8 @@ export default function PlaylistCard({
 
           <button
             onClick={onToggle}
-            className={`transition-transform cursor-pointer ${
-              isOpen ? "rotate-180" : ""
-            }`}
+            className={`transition-transform cursor-pointer ${isOpen ? "rotate-180" : ""
+              }`}
           >
             <FiChevronDown size={25} />
           </button>
