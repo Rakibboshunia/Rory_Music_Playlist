@@ -1,8 +1,16 @@
+import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { CheckCircle, Music } from "lucide-react";
+import toast from "react-hot-toast";
 
 export default function PaymentSuccess() {
   const navigate = useNavigate();
+
+  useEffect(() => {
+    toast.success("Your payment is successful and Your playlist is generating. Please be patient.", {
+      duration: 5000,
+    });
+  }, []);
 
   return (
     <div className="relative min-h-screen flex items-center justify-center overflow-hidden bg-linear-to-br from-[#F3F6FF] via-[#EEF1FF] to-[#FAFBFF] px-4">
